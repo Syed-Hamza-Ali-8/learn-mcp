@@ -1,0 +1,2 @@
+# Local environment variables for Wrangler dev (no secrets needed in Step 01).
+# Copy to .dev.vars if you add local overrides later; never commit .dev.vars.
